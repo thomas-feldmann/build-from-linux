@@ -39,7 +39,8 @@ fi
 
 if [[ -n ${MAC_VM:-} ]]; then
     uri=${LIBVIRT_URI:-qemu:///system}
-    if [[ $(LC_ALL=C virsh -c "$uri" domstate "$MAC_VM") != running ]]; then
+    state=$(LC_ALL=C virsh -c "$uri" domstate "$MAC_VM")   # on its own line, so that an error stops the script
+    if [[ $state != running ]]; then
         virsh -c "$uri" start "$MAC_VM" >&2
     fi
 fi

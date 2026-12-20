@@ -77,7 +77,7 @@ The scripts only need a Mac that answers over SSH with a key, has Xcode installe
 
 - The macOS version of Ant Wars has not been tested in play yet and is not notarized by Apple, so macOS warns before the first start.
 - The iPhone app was tested in the iPhone simulator, not on a real iPhone.
-- The scripts here are generalised copies of the ones I use in my projects. The round trip of `build-on-mac.sh` was tested with a simulated Mac so far, and the generalised Mac scripts have not been run on macOS in this form yet.
+- The scripts here are generalised copies of the ones I use in my projects. `build-on-mac.sh` and `build-ipa.sh` were tested with PDF-to-Job: from the commit to the finished IPA file in about 40 seconds. `upload-testflight.sh` and `build-unreal.sh` have not been run in this generalised form yet.
 
 ## About
 
