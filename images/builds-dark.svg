@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 460" width="940" height="460" role="img" aria-label="From a Linux computer, Linux and Android versions are built on the same computer, Windows versions on Windows, and macOS and iPhone versions on a Mac over SSH. The finished files come back." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>From a Linux computer, Linux and Android versions are built on the same computer, Windows versions on Windows, and macOS and iPhone versions on a Mac over SSH. The finished files come back.</title>
+<defs><marker id="line" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9z" fill="#7d8590"/></marker><marker id="accent" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9z" fill="#f0883e"/></marker></defs>
+<rect width="940" height="460" rx="12" fill="#0d1117"/>
+<text x="24" y="38" font-size="14" fill="#9198a1" font-weight="600" text-anchor="start">I work here</text>
+<text x="440" y="38" font-size="14" fill="#9198a1" font-weight="600" text-anchor="start">Built on</text>
+<text x="728" y="38" font-size="14" fill="#9198a1" font-weight="600" text-anchor="start">Finished files</text>
+<rect x="24" y="60" width="270" height="376" rx="10" fill="#010409" stroke="#3d444d" stroke-width="1.5"/>
+<text x="44" y="98" font-size="19" fill="#f0f6fc" font-weight="600" text-anchor="start">My Linux computer</text>
+<text x="44" y="122" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">Code, Git, every build command</text>
+<path d="M44 144H274" stroke="#3d444d" stroke-width="1"/>
+<text x="44" y="176" font-size="13" fill="#f0f6fc" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">$ git commit</text>
+<text x="44" y="292" font-size="13" fill="#f0f6fc" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">$ ./build-on-mac.sh \</text>
+<text x="44" y="314" font-size="13" fill="#f0f6fc" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">&#160;&#160;&#160;&#160;~/my-app MyApp.ipa …</text>
+<text x="44" y="344" font-size="13" fill="#9198a1" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">Sending the last commit</text>
+<text x="44" y="366" font-size="13" fill="#9198a1" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">Building</text>
+<text x="44" y="388" font-size="13" fill="#f0883e" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">out/MyApp.ipa</text>
+<text x="44" y="206" font-size="13" fill="#f0f6fc" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">$ ./gradlew \</text>
+<text x="44" y="228" font-size="13" fill="#f0f6fc" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">&#160;&#160;&#160;&#160;assembleRelease</text>
+<rect x="440" y="60" width="200" height="136" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/>
+<text x="460" y="124.0" font-size="17" fill="#f0f6fc" font-weight="600" text-anchor="start">Linux</text>
+<text x="460" y="146.0" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">the same computer</text>
+<rect x="440" y="216" width="200" height="64" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/>
+<text x="460" y="244.0" font-size="17" fill="#f0f6fc" font-weight="600" text-anchor="start">Windows</text>
+<text x="460" y="266.0" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">PC or virtual machine</text>
+<rect x="440" y="300" width="200" height="136" rx="8" fill="#151b23" stroke="#f0883e" stroke-width="2"/>
+<text x="460" y="364.0" font-size="17" fill="#f0f6fc" font-weight="600" text-anchor="start">Mac</text>
+<text x="460" y="386.0" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">real or virtual, Xcode</text>
+<path d="M300 128H430" fill="none" stroke="#7d8590" stroke-width="2" marker-end="url(#line)"/>
+<text x="365" y="117" font-size="13.5" fill="#9198a1" font-weight="600" text-anchor="middle">local</text>
+<path d="M300 248H430" fill="none" stroke="#7d8590" stroke-width="2" marker-end="url(#line)"/>
+<text x="365" y="237" font-size="13.5" fill="#9198a1" font-weight="600" text-anchor="middle">remote</text>
+<path d="M300 346H430" fill="none" stroke="#f0883e" stroke-width="2" marker-end="url(#accent)"/>
+<text x="365" y="335" font-size="13.5" fill="#f0883e" font-weight="600" text-anchor="middle">commit, SSH</text>
+<path d="M434 390H306" fill="none" stroke="#f0883e" stroke-width="2" marker-end="url(#accent)"/>
+<text x="365" y="412" font-size="13.5" fill="#f0883e" font-weight="600" text-anchor="middle">finished file</text>
+<path d="M646 94H714" fill="none" stroke="#7d8590" stroke-width="2" marker-end="url(#line)"/>
+<text x="728" y="91" font-size="17" fill="#f0f6fc" font-weight="600" text-anchor="start">Linux</text>
+<text x="728" y="111" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">ZIP, AppImage, Flatpak</text>
+<path d="M646 162H714" fill="none" stroke="#7d8590" stroke-width="2" marker-end="url(#line)"/>
+<text x="728" y="159" font-size="17" fill="#f0f6fc" font-weight="600" text-anchor="start">Android</text>
+<text x="728" y="179" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">APK</text>
+<path d="M646 248H714" fill="none" stroke="#7d8590" stroke-width="2" marker-end="url(#line)"/>
+<text x="728" y="245" font-size="17" fill="#f0f6fc" font-weight="600" text-anchor="start">Windows</text>
+<text x="728" y="265" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">ZIP</text>
+<path d="M646 334H714" fill="none" stroke="#f0883e" stroke-width="2" marker-end="url(#accent)"/>
+<text x="728" y="331" font-size="17" fill="#f0f6fc" font-weight="600" text-anchor="start">macOS</text>
+<text x="728" y="351" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">App as ZIP</text>
+<path d="M646 402H714" fill="none" stroke="#f0883e" stroke-width="2" marker-end="url(#accent)"/>
+<text x="728" y="399" font-size="17" fill="#f0f6fc" font-weight="600" text-anchor="start">iPhone</text>
+<text x="728" y="419" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">IPA, TestFlight</text>
+</svg>

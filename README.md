@@ -2,17 +2,10 @@
 
 I work on Linux, and my programs still come out for Windows, macOS, Android and iPhone. This repository shows how, with the scripts I use for the hardest part: **macOS and iPhone builds, started from Linux and built on a Mac, real or virtual, over SSH.**
 
-```mermaid
-flowchart LR
-    L["My Linux computer<br>code, Git, all commands"]
-    L --> N["Linux<br>ZIP, AppImage, Flatpak"]
-    L --> A["Android<br>APK"]
-    L -->|SSH| M["Mac, real or virtual<br>Xcode"]
-    L -->|SSH| W["Windows computer<br>or virtual machine"]
-    M --> MA["macOS<br>app as ZIP"]
-    M --> I["iPhone<br>IPA, TestFlight"]
-    W --> WI["Windows<br>ZIP"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/builds-dark.svg">
+  <img src="images/builds-light.svg" width="940" alt="From my Linux computer, Linux and Android versions are built on the same computer and Windows versions on Windows. For macOS and iPhone, a script sends the commit to a Mac over SSH and brings the finished file back.">
+</picture>
 
 ## What I build this way
 
